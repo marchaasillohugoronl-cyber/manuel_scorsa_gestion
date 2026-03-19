@@ -1,0 +1,1 @@
+-- Pega aquí todo tu SQL de creación de tablas
